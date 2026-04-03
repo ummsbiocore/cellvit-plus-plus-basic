@@ -18,7 +18,7 @@ output:
  path "*.{geojson,json}"  ,emit:g_1_outputDir00 
  path "${wsi_path}"  ,emit:g_1_tiff_file11 
 
-container "quay.io/viascientific/cellvit-plus-plus:1.0.0"
+container "quay.io/ummsbiocore/cellvit-plus-plus:1.0.0"
 machineType "g2-standard-(4|8|16)"
 containerOptions "--shm-size=10g"
 

@@ -68,4 +68,4 @@ One can use the publicly available Openslide image. The link to the file is belo
 # **References & Additional Documentation**
 
 - **Related Papers**: CellViT: Vision Transformers for Cell Detection and Segmentation in Histopathological Images
-- **Container Registry**: quay.io/viascientific/cellvit-plus-plus:1.0.0
+- **Container Registry**: quay.io/ummsbiocore/cellvit-plus-plus:1.0.0
